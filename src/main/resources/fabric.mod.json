@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fakepay",
+  "version": "1.0.0",
+  "name": "FakePay",
+  "description": "Client-side fake payment visuals for DonutSMP with a 2% tax. No payments are actually sent.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.fakepay.FakePayMod"],
+    "client": ["com.example.fakepay.FakePayMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
